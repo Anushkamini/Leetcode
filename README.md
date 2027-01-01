@@ -278,6 +278,7 @@ Happy Coding! 🚀
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/Anushkamini/Leetcode/tree/master/0069-sqrtx) |
+| [0278-first-bad-version](https://github.com/Anushkamini/Leetcode/tree/master/0278-first-bad-version) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Anushkamini/Leetcode/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Anushkamini/Leetcode/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Anushkamini/Leetcode/tree/master/2333-minimum-sum-of-squared-difference) |
@@ -575,4 +576,8 @@ Happy Coding! 🚀
 |  |
 | ------- |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/Anushkamini/Leetcode/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Anushkamini/Leetcode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
